@@ -1,0 +1,32 @@
+ZEPTSTEIN NIGHTS                                          Ugly Face Studios
+
+START
+  Windows  Unzip, then open "Zeptstein Nights.exe". If Windows warns about an
+           unknown publisher: More info, Run anyway.
+  Mac      Unzip and move the app to Applications. The app is not registered with
+           Apple, so the first time: right-click it, Open, Open. On newer systems:
+           System Settings, Privacy & Security, Open Anyway.
+  The first start takes longer than the later ones.
+
+MODES
+  Survival  Gather, craft and build by day. The dead come at night, more each night.
+  Creative  Every item for free, G to fly, nothing hurts.
+
+KEYS
+  WASD walk    Shift run    Space jump    C crouch    Shift+C slide    E use, ride, drive
+  I bag and crafting (needs only the materials, no workbench)
+  B build:  left click places, right click turns, wheel changes the piece,
+            Z changes its shape, X takes a piece down and gives the material back
+  1-9 hotbar   R reload   F torch   M map   U tunnels (at a way down)   Esc options
+  Creative: G fly, click on the map to fly there
+
+FRIENDS
+  One player opens a world with "Play with friends" (or Esc, "Let friends join").
+  The address is in the Esc menu. The others choose "Join a friend" and type it.
+  Works on the same Wi-Fi. Over the internet, all install a free VPN such as Tailscale
+  and use the address it gives, or the host forwards UDP port 24560 in the router.
+  Shared: players, time of day, buildings, felled trees, picked-up things.
+  Each player's own game runs its zombies, animals and vehicles.
+
+SLOW?
+  Esc, Graphics: choose LOW, or lower "Render resolution".
