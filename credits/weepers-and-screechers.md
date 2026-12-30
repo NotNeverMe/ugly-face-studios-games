@@ -1,0 +1,371 @@
+# Credits
+
+Weepers & Screechers is built with [Godot Engine](https://godotengine.org) 4.7 (MIT licence).
+Every third-party asset is used under the licence shown. CC0 assets need no credit; it is given gladly.
+Assets marked NonCommercial (NC) or Sketchfab Free Standard may not be used in a commercial release without
+the author's permission; check them before selling or publishing the game.
+
+## Statues (3D scans and models)
+
+- Engel - standing angel looking upward (Calvary, Eisenstadt, AT) - photogrammetry scan by noe-3d.at (Sketchfab user www.noe-3d.at) (CC-BY-4.0)
+- Engel - seated mourning angel with lowered torch (St. Marx cemetery, Vienna) - photogrammetry scan by noe-3d.at (Sketchfab user www.noe-3d.at) (CC0-1.0)
+- Grabengel - angel leaning on a draped-urn grave monument (St. Marx cemetery, Vienna) - photogrammetry scan by noe-3d.at (Sketchfab user www.noe-3d.at) (CC0-1.0)
+- Grab Albrechtsberger - seated angel with folded hands (St. Marx cemetery, Vienna) - photogrammetry scan by noe-3d.at (Sketchfab user www.noe-3d.at) (CC0-1.0)
+- Engel - standing angel pointing/reaching (cemetery gate, Grafenberg, Lower Austria) - photogrammetry scan by noe-3d.at (Sketchfab user www.noe-3d.at) (CC-BY-4.0)
+- Grab Forstner von Billau - kneeling angel weeping over a broken column (Vienna Central Cemetery) - photogrammetry scan by noe-3d.at (Sketchfab user www.noe-3d.at) (CC-BY-4.0)
+- Englen Gabriel? med due (Angel Gabriel? with dove), SMK Royal Cast Collection KAS1221 - 3D scan of plaster cast by Unknown medieval sculptor; plaster cast + 3D scan: Statens Museum for Kunst (SMK), Royal Cast Collection (Public-Domain (SMK: PDM-1.0; Commons: PD-old-100-expired + CC0 for the scan))
+- Pudicitia (standing woman in chiton and himation), SMK Royal Cast Collection KAS199 - 3D scan of plaster cast by Unknown Roman sculptor; plaster cast + 3D scan: Statens Museum for Kunst (SMK), Royal Cast Collection (Public-Domain (SMK: PDM-1.0; Commons: PD-old-100-expired + CC0 for the scan))
+- Seated Virgin of Sorrows (Mater dolorosa, after Germain Pilon), SMK Royal Cast Collection KAS1999 - 3D scan of plaster cast by After Germain Pilon (16th c.); plaster cast + 3D scan: Statens Museum for Kunst (SMK), Royal Cast Collection (Public-Domain (SMK: PDM-1.0; Commons: PD-old-100-expired + CC0 for the scan))
+- Gothic Statue - veiled, crowned, chained robed figure (Poly Haven) by Benny Weimer (Poly Haven) (CC0-1.0)
+- Silence - Seated Cupid ('L'Amour menacant') after Etienne-Maurice Falconet, Rijksmuseum - photogrammetry scan by andreidrmb on Sketchfab (GLB metadata lists the earlier handle 'drvrstudio') (CC-BY-4.0)
+- Engel (noe-3d.at) by noe-3d.at (CC0-1.0)
+- Grabfigur (noe-3d.at) by noe-3d.at (CC0-1.0)
+- Laurel Grove Cemetery Angel (jamiezerillo) by jamiezerillo (CC-BY-4.0)
+- Engel (noe-3d.at) by noe-3d.at (CC-BY-4.0)
+- Cemetery Angel (vincurek.f) by vincurek.f (CC-BY-4.0)
+- 167 Sint-Jan, engel met zwaard (Erfgoed 's-Hertogenbosch) by Erfgoed 's-Hertogenbosch (CC-BY-4.0)
+- Angel statue by AK STUDIO (CC Attribution, Sketchfab)
+- Orthodox Angel Statue Scan by renderpunk (CC Attribution-ShareAlike, Sketchfab)
+- Graveyard Angel Stone Sculpture Statue by Cultural Heritage Imaging (Free Standard, Sketchfab)
+- Weeping Angel All poses by NO DONT EAT ME CASEOH (Ferris wheel) (CC Attribution, Sketchfab)
+- free Angels Statues - Retopoed (kinda) by JJORIS (CC Attribution, Sketchfab)
+- Wooden Angel Sculpture by Samuel F. Angrick-Johanns (Oneironauticus) (CC Attribution, Sketchfab)
+
+## Weapons and items
+
+- Service Pistol by Poly Haven (CC0)
+- High Poly Glock-18 by Locarem (CC0, OpenGameArt)
+- Colt Peacemaker by Wilbruh (CC BY 4.0)
+- Desert Eagle by ELIZION (CC BY 4.0)
+- KRSV VECTOR by h1ggs (CC BY 4.0)
+- Pump-action shotgun by 3DModelsCC0 (CC0)
+- Double Barrel Shotgun by Sebastian Kansik (CC BY 4.0)
+- AK-47 by 3DModelsCC0 (CC0)
+- M249 Machine Gun by jmanginger98 (CC BY 4.0)
+- HK G28 Sniper Rifle by trolosqlfod (CC BY 4.0)
+- Sniper by DJMaesen (CC BY 4.0)
+- Flashlight by 3DModelsCC0 (CC0)
+- Quad Night Vision Goggle by VassKacsoHunor (CC BY 4.0)
+- Quad Night Vision Goggle by VassKacsoHunor (CC BY 4.0), recoloured
+- Plastic Torch 6V by Poly Haven (CC0)
+- Holy Cross (game ready asset) by Aparicio Silva 3D (CC BY 4.0)
+- Holy Water by spooneystone (CC BY 4.0)
+- Grenade by DJMaesen (CC BY 4.0)
+- Flashbang M84 by 3DModelsCC0 (CC0)
+- Alarm Clock from Alexander Orban by orbandallas (CC BY 4.0)
+- Vintage Film Camera Eumig C16R by nika.tendetnik (CC BY 4.0)
+- mp3 player by RARYA (CC BY 4.0)
+- Knife by radzer (CC BY-NC 4.0)
+
+## Furniture, exhibits and props
+
+- Arm Chair 01 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Wooden Chair 01 by Jake Mobley (Poly Haven) (CC0-1.0)
+- Sofa 01 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Sofa 03 by Fran Calvente (Poly Haven) (CC0-1.0)
+- Rockingchair 01 by Jorge Camacho (Poly Haven) (CC0-1.0)
+- School Chair 01 by Ethan Place (Poly Haven) (CC0-1.0)
+- upholstered bench by alixbaur (https://sketchfab.com/alixbaur) (CC-BY-4.0)
+- Sofa - Classic furniture set by chris_models (CC BY 4.0)
+- Classic Console 01 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Metal Office Desk by Ulan Cabanilla (Poly Haven) (CC0-1.0)
+- Round Wooden Table 01 by Ulan Cabanilla (Poly Haven) (CC0-1.0)
+- Dining Table by Aron Łyczek (Poly Haven) (CC0-1.0)
+- Gothic Cabinet 01 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Vintage Cabinet 01 by Rico Cilliers (Poly Haven) (CC0-1.0)
+- Shelf 01 by Gabriel Radić (Poly Haven) (CC0-1.0)
+- Wooden Bookshelf Worn by Ulan Cabanilla (Poly Haven) (CC0-1.0)
+- Vintage Wooden Drawer 01 by James Ray Cock (Poly Haven) (CC0-1.0)
+- Steel Frame Shelves 01 by James Ray Cock (Poly Haven) (CC0-1.0)
+- Worn Metal Rack by Console Art Cybernetic (Sketchfab Free Standard)
+- Pallet Racking by YadroGames (https://sketchfab.com/yadrogames) (CC-BY-4.0)
+- Wooden Crate 02 by James Ray Cock, Jurita Burger (Poly Haven) (CC0-1.0)
+- Wooden Military Crate by Console Art Cybernetic (Sketchfab Free Standard)
+- Cardboard Box 01 by Rahul Chaudhary (Poly Haven) (CC0-1.0)
+- Pallet 01 (TheBaseMesh) by TheBaseMesh (CC0-1.0)
+- Vintage Suitcase by Maximilian Schuster (Poly Haven) (CC0-1.0)
+- Chandelier 01 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Chandelier 02 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Chandelier 03 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Lantern Chandelier 01 by Kirill Sannikov (Poly Haven) (CC0-1.0)
+- Hanging Industrial Lamp by Kuutti Siitonen (Poly Haven) (CC0-1.0)
+- Mounted Fluorescent Lights by Ulan Cabanilla (Poly Haven) (CC0-1.0)
+- Pull Chain Light Socket by Josh Dean (Poly Haven) (CC0-1.0)
+- Industrial Wall Sconce by Ulan Cabanilla (Poly Haven) (CC0-1.0)
+- Desk Lamp Arm 01 by Yann Kervran, Kuutti Siitonen (Poly Haven) (CC0-1.0)
+- Titanic Lamp by carlcapu9 (Sketchfab Free Standard)
+- Marble Bust 01 by Rico Cilliers (Poly Haven) (CC0-1.0)
+- Lion Head by Tina (Poly Haven) (CC0-1.0)
+- Antique Ceramic Vase 01 by James Ray Cock (Poly Haven) (CC0-1.0)
+- 2020.421.3 Vase for a Garniture Set (museum scan, CC0 per source)
+- Vintage Grandfather Clock 01 by Yann Kervran, James Ray Cock (Poly Haven) (CC0-1.0)
+- Wall Clock by PierreB3D (Poly Haven) (CC0-1.0)
+- Ornate Mirror 01 by James Ray Cock (Poly Haven) (CC0-1.0)
+- Fancy Picture Frame 01 by Rob Tuytel, Rico Cilliers (Poly Haven) (CC0-1.0)
+- Fancy Picture Frame 02 by Rob Tuytel, Rico Cilliers (Poly Haven) (CC0-1.0)
+- Book Encyclopedia Set 01 by John Malcolm (Poly Haven) (CC0-1.0)
+- Binder Notebook by DaDrood (Poly Haven) (CC0-1.0)
+- Tea Set 01 by James Ray Cock, Rico Cilliers, Jurita Burger (Poly Haven) (CC0-1.0)
+- Gamblers hip flask by KneeKnow (CC BY 4.0)
+- Utility Knife by Veerle Zandstra (CC BY 4.0)
+- Vintage Microscope by Luis José Fernández Rodríguez (Poly Haven) (CC0-1.0)
+- Television 02 by Benny Weimer (Poly Haven) (CC0-1.0)
+- Wet Floor Sign 01 by Fran Calvente (Poly Haven) (CC0-1.0)
+- Korean Fire Extinguisher 01 by UM JOORIN (Poly Haven) (CC0-1.0)
+- Fire Alarm by Slinc (Poly Haven) (CC0-1.0)
+- Security Camera 01 by Alexander Otterbeck, Yann Kervran (Poly Haven) (CC0-1.0)
+- Metal Trash Can by GurJas Studios (Poly Haven) (CC0-1.0)
+- Hand Truck by Mutanzom3D (Poly Haven) (CC0-1.0)
+- Industrial Storage Cart by Jule Bielitz (Poly Haven) (CC0-1.0)
+- Wooden Ladder by Miroslav Turura (Poly Haven) (CC0-1.0)
+- Wooden Broom by Balen (Poly Haven) (CC0-1.0)
+- Mop Bucket (TheBaseMesh) by TheBaseMesh (CC0-1.0)
+- Power Box 01 by Rico Cilliers, Yann Kervran (Poly Haven) (CC0-1.0)
+- Wheelchair 01 by Garreth Dean (Poly Haven) (CC0-1.0)
+- Hospital Stretcher by Gunnar Correa (https://sketchfab.com/gunnarcorrea) (CC-BY-4.0)
+- Autopsy Lab - Assets by Evan Petrov (https://sketchfab.com/EvanPetrov) (CC-BY-4.0)
+- Old Dirty Sink - Low Poly by W0nnaFight (https://sketchfab.com/WannaFight) (CC-BY-4.0)
+- Old Caffee Vending Machine by gorzi (https://sketchfab.com/gorzi90) (CC-BY-4.0)
+- Emergency Escape Light by Gurazh (https://sketchfab.com/gurazh) (CC-BY-4.0)
+- Dried House Plant by Christian Rehm (https://sketchfab.com/christianrehm) (CC-BY-4.0)
+- Coat Rack by Whostea (https://sketchfab.com/Whostea) (CC-BY-4.0)
+- Scaffolding by kubassa (https://sketchfab.com/kubassa) (CC-BY-4.0)
+- Iron Radiator (TheBaseMesh) by TheBaseMesh (CC0-1.0)
+- Display Case by StephanTTM (https://sketchfab.com/StephanTTM) (CC-BY-4.0)
+- Display Vitrine by trijoko.maryadi (https://sketchfab.com/trijoko.maryadi) (CC-BY-4.0)
+- Velvet Rope by dayoung.ko (https://sketchfab.com/dayoung.ko) (CC-BY-4.0)
+- Marble Pillar by Louqeekon (CC BY 4.0)
+- Irish deer fossil by Uninspirational (CC BY 4.0)
+- Museum display: Cretaceous fossils (MOTE) by Digital Atlas of Ancient Life (CC0)
+- Lion Skull by Auckland Museum (CC BY 4.0)
+- Heirloom Violin by Queen Rose (CC BY 4.0)
+- Lewis Chess Set by The British Museum (CC BY-NC 4.0)
+- Broken Stone Pillar by Aupuma (CC BY 4.0)
+- Roman Marble Ornate Plinth by Actual360production (CC BY 4.0)
+- Concrete Pedestal Photoscan by Martin Ibbett (CC BY 4.0)
+- Feet Legs Statue Broken by wareFLO (CC BY 4.0)
+- Headless Angel Figure Scan by Milkislegit (CC BY 4.0)
+- Set of 4 Concrete rubble chunks by matousekfoto (CC BY 4.0)
+
+## Textures
+
+- marble_01 by Poly Haven (CC0)
+- Marble016 by ambientCG (CC0)
+- floor_tiles_02 by Poly Haven (CC0)
+- herringbone_parquet by Poly Haven (CC0)
+- old_wood_floor by Poly Haven (CC0)
+- Carpet013 by ambientCG (CC0)
+- dirty_carpet by Poly Haven (CC0)
+- concrete_floor_worn_001 by Poly Haven (CC0)
+- worn_tile_floor by Poly Haven (CC0)
+- Tiles131 by ambientCG (CC0)
+- beige_wall_001 by Poly Haven (CC0)
+- damaged_plaster by Poly Haven (CC0)
+- decrepit_wallpaper by Poly Haven (CC0)
+- dark_paneled_wood by Poly Haven (CC0)
+- Bricks094 by ambientCG (CC0)
+- Bricks008 by ambientCG (CC0)
+- sandstone_blocks_08 by Poly Haven (CC0)
+- long_white_tiles by Poly Haven (CC0)
+- Concrete034 by ambientCG (CC0)
+- roof_planks by Poly Haven (CC0)
+- OfficeCeiling001 by ambientCG (CC0)
+- ceiling_interior by Poly Haven (CC0)
+- Concrete035 by ambientCG (CC0)
+- wooden_panels by Poly Haven (CC0)
+- medieval_blocks_03 by Poly Haven (CC0)
+- Metal037 by ambientCG (CC0)
+- green_metal_rust by Poly Haven (CC0)
+- Metal009 by ambientCG (CC0)
+- rusty_metal_02 by Poly Haven (CC0)
+- Marble012 by ambientCG (CC0)
+- Concrete036 by ambientCG (CC0)
+- Metal016 by ambientCG (CC0)
+- Marble019 by ambientCG (CC0)
+- plaster_grey_04 by Poly Haven (CC0)
+
+## Paintings (public domain)
+
+- Old Man with a Gold Chain - Rembrandt van Rijn (1631)
+- An Old Man in a Fur Cap - Karel van der Pluym (c. 1655)
+- Old Man Lighting a Pipe - Johann Carl Loth (c. 1660)
+- Portrait of a Grand Master of the Knights of Malta, Martin de Redin - Mattia Preti (c. 1660)
+- Young Woman at an Open Half-Door - Workshop of Rembrandt van Rijn (1645)
+- A Lamplight Study: Herr Joachim - George Frederick Watts (1868)
+- Self-Portrait - Salvator Rosa (ca. 1647)
+- The Assumption of the Virgin - El Greco (1577–79)
+- The Resurrection - Cecco del Caravaggio (c. 1619-20)
+- The Ecstasy of Saint Francis - Giovanni Baglione (1601)
+- Tobias and the Angel - Jean Charles Cazin (1878)
+- The Temptation of the Magdalene - Jacob Jordaens (c. 1616)
+- Virgin and Child with Angels - Giulio Cesare Procaccini (c. 1610)
+- Penitent Saint Peter - Jusepe de Ribera (c. 1630)
+- Job - Spanish, possibly Seville; or Italian, possibly Naples (c. 1618–c. 1630)
+- The Crucifixion of Saint Andrew - Caravaggio (1606–7)
+- Saint Jerome - Jusepe de Ribera (c. 1638–40)
+- The Penitent Magdalen - Georges de La Tour (ca. 1640)
+- Scenes of Witchcraft: Night - Salvator Rosa (c. 1645–49)
+- Island of the Dead - Arnold Böcklin (1880)
+- Two Men Contemplating the Moon - Caspar David Friedrich (ca. 1825–30)
+- Landscape with the Ruins of the Castle of Egmond - Jacob van Ruisdael (1650–55)
+- Moonrise - George Inness (1891)
+- The Storm - Georges Michel (c. 1814–c. 1830)
+- The Race Track (Death on a Pale Horse) - Albert Pinkham Ryder (c. 1896–1908)
+- The Burning of the Houses of Lords and Commons, 16 October 1834 - Joseph Mallord William Turner (1835)
+- Still Life with a Skull and a Writing Quill - Pieter Claesz (1628)
+- A Vanitas Still Life with a Flag, Candlestick, Musical Instruments, Books, Writing Paraphernalia, Globes, and Hourglass - Edwaert Collier (1662)
+- Still Life with Game Fowl - Juan Sánchez Cotán (c. 1600–3)
+- Dead Birds and Shot Bags - Attributed to Pieter Boel (c. 1660)
+- Calf's Head and Ox Tongue - Gustave Caillebotte (c. 1882)
+- Still Life - Pieter Claesz (c. 1625)
+- Fishing Boats with Hucksters Bargaining for Fish - Joseph Mallord William Turner (1837–38)
+- Barks Fleeing Before the Storm - Jules Dupré (1870–75)
+- Nocturne: Blue and Gold—Southampton Water - James McNeill Whistler (1872)
+- Early Morning After a Storm at Sea - Winslow Homer (1900–1903)
+- The Old Temple - Hubert Robert (1787/88)
+- A Storm Behind the Isle of Wight - Julius Caesar Ibbetson (c.179(?))
+
+## Sounds
+
+- "Fantozzi's Footsteps (Grass/Sand & Stone)" by Fantozzi (CC0) - https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+- "Kenney Impact Sounds" by Kenney (kenney.nl) (CC0) - https://kenney.nl
+- "Wet Splat 2.mp3" by nebulasnails (CC0) - https://freesound.org/people/nebulasnails/sounds/495117/
+- "Wet Splat 1.mp3" by nebulasnails (CC0) - https://freesound.org/people/nebulasnails/sounds/495118/
+- "100 CC0 SFX #2" by rubberduck (CC0) - https://opengameart.org/content/100-cc0-sfx-2
+- "impact-stone-heavy.wav" by kasparsj (CC0) - https://freesound.org/people/kasparsj/sounds/513694/
+- "Kenney Rpg Audio" by Kenney (kenney.nl) (CC0) - https://kenney.nl
+- "The Free Firearm Sound Library" by bart (CC0) - https://opengameart.org/content/the-free-firearm-sound-library
+- "A generic 9mm pistol being reloaded once // really bright and trebly sounding // 1 take" by serøutōnin--deprivəd (CC0) - https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/854499/
+- "Makarov 9mm Handgun being reloaded while empty. Full sequence" by serøutōnin--deprivəd (CC0) - https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/693124/
+- "1911 .45 Inserting Magazine Chambering Round.wav" by shelbyshark (CC0) - https://freesound.org/people/shelbyshark/sounds/508242/
+- "Clean Revolver Reload" by Dredile (CC0) - https://freesound.org/people/Dredile/sounds/177863/
+- "22lr Revolver ejecting bullets from cylinder" by serøutōnin--deprivəd (CC0) - https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/693125/
+- "Shotgun Shell Load" by Bratish (CC0) - https://freesound.org/people/Bratish/sounds/500293/
+- "Shotgun Reload Sound effects" by zer0_sol (CC0) - https://opengameart.org/content/shotgun-reload-sound-effects
+- "EnfieldRifle.wav" by SuperPhat (CC0) - https://freesound.org/people/SuperPhat/sounds/410442/
+- "Mosin Nagant Bolt Action Cycle" by Zott820 (CC0) - https://freesound.org/people/Zott820/sounds/370345/
+- "Remington 870 12 gauge shotgun pump racking cha chock" by TotallyPhilip (CC0) - https://freesound.org/people/TotallyPhilip/sounds/755495/
+- "AK-47 Assault Rifle being unloaded and reloaded" by serøutōnin--deprivəd (CC0) - https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/674742/
+- "An M16 Rifle being reloaded while empty; full sequence" by serøutōnin--deprivəd (CC0) - https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/725397/
+- "AR15 M4 Gun Hardware Magazine Movement Sounds" by jackthemurray (CC0) - https://freesound.org/people/jackthemurray/sounds/393732/
+- "Dry Fire" by brianhanson2nd (CC0) - https://freesound.org/people/brianhanson2nd/sounds/171211/
+- "A rifle being dry fired once" by serøutōnin--deprivəd (CC0) - https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/725402/
+- "Double Action Revolver Empty Chamber.wav" by shelbyshark (CC0) - https://freesound.org/people/shelbyshark/sounds/501562/
+- "Brass bullet shell casing drop onto concrete, multiple takes" by GrayJoy (CC0) - https://freesound.org/people/GrayJoy/sounds/210102/
+- "Bouncing Shell Casings (Various Sizes)" by GryffDavid (CC0) - https://freesound.org/people/GryffDavid/sounds/318964/
+- "empty shotgun shells/casings hitting ground bouncing" by Metrolynn (CC0) - https://freesound.org/people/Metrolynn/sounds/620929/
+- "equipment clicks III" by LFA (CC0) - https://opengameart.org/content/equipment-clicks-iii
+- "Basic Melee Swing / Miss / Whoosh" by SypherZent (CC0) - https://freesound.org/people/SypherZent/sounds/420668/
+- "Strong Melee Swing" by SypherZent (CC0) - https://freesound.org/people/SypherZent/sounds/420670/
+- "Hard Swing 1" by magnuswaker (CC0) - https://freesound.org/people/magnuswaker/sounds/523230/
+- "RPG Sound Pack" by artisticdude (CC0) - https://opengameart.org/content/rpg-sound-pack
+- "Stone hit" by CamoMano (CC0) - https://freesound.org/people/CamoMano/sounds/431019/
+- "75 CC0 breaking / falling / hit sfx" by rubberduck (CC0) - https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+- "S_L_1_Friction_Stone_01.wav" by Tim_Verberne (CC0) - https://freesound.org/people/Tim_Verberne/sounds/576087/
+- "Low Stone Rubbing – Deep Rock Scrape" by NikoletB (CC0) - https://freesound.org/people/NikoletB/sounds/846434/
+- "Stone Scrape – Rock on Rock Rubbing" by NikoletB (CC0) - https://freesound.org/people/NikoletB/sounds/846425/
+- "Heavy Stone Scraping, Being Dragged" by CheatinSloth (CC0) - https://freesound.org/people/CheatinSloth/sounds/738784/
+- "Dragging a Cinderblock Across Concrete" by PostProdDog (CC0) - https://freesound.org/people/PostProdDog/sounds/578488/
+- "stone_sliding.wav" by Rooms_Boxes (CC0) - https://freesound.org/people/Rooms_Boxes/sounds/424169/
+- "cinderblock scrape 5.wav" by patchytherat (CC0) - https://freesound.org/people/patchytherat/sounds/530990/
+- "concrete1.mp3" by Faceonmars (CC0) - https://freesound.org/people/Faceonmars/sounds/106258/
+- "stonegrind1.mp3" by j1987 (CC0) - https://freesound.org/people/j1987/sounds/95007/
+- "dekk_fractanimal_dragging_brick_concrete.wav" by johnnydekk (CC0) - https://freesound.org/people/johnnydekk/sounds/581338/
+- "RockCrack03" by falcospizaetus (CC0) - https://freesound.org/people/falcospizaetus/sounds/489905/
+- "Cracking Earthquake (cracking soil, cracking stone)" by uagadugu (CC0) - https://freesound.org/people/uagadugu/sounds/222521/
+- "Concrete Breaks Several Denoised" by loganzsound (CC0) - https://freesound.org/people/loganzsound/sounds/843339/
+- "Stone crash" by discofield (CC0) - https://freesound.org/people/discofield/sounds/711657/
+- "Rock destroy" by Bertsz (CC0) - https://freesound.org/people/Bertsz/sounds/524312/
+- "stone falls and breaks low pitch.aiff" by SoundCollectah (CC0) - https://freesound.org/people/SoundCollectah/sounds/109360/
+- "Stone Crumble 2" by Kastenfrosch (CC0) - https://freesound.org/people/Kastenfrosch/sounds/521956/
+- "Bricks/Stones/Rocks/Gravel Falling" by iwanPlays (CC0) - https://freesound.org/people/iwanPlays/sounds/567249/
+- "Gravel Stone Dirt Debris Falling Small 1 12" by Sheyvan (CC0) - https://freesound.org/people/Sheyvan/sounds/569745/
+- "Fall debris (crash)" by xkeril (CC0) - https://freesound.org/people/xkeril/sounds/703248/
+- "Foley_Stones_Falls_Debris_Stereo_DR05.wav" by Nox_Sound (CC0) - https://freesound.org/people/Nox_Sound/sounds/550342/
+- "Rocks - hits" by JoseDu (CC0) - https://freesound.org/people/JoseDu/sounds/328926/
+- "Gore Bursting horror body tear disrupt break" by EricsSoundschmiede (CC0) - https://freesound.org/people/EricsSoundschmiede/sounds/494688/
+- "Tear/Skin Gore" by Err0rC0de (CC0) - https://freesound.org/people/Err0rC0de/sounds/704771/
+- "Gore sounds" by Duasun (CC0) - https://freesound.org/people/Duasun/sounds/631895/
+- "Broken Bone and Flesh.mp3" by Podcapocalipsis (CC0) - https://freesound.org/people/Podcapocalipsis/sounds/520222/
+- "Monster screams.wav" by gpag1 (CC0) - https://freesound.org/people/gpag1/sounds/391552/
+- "Demon_Ghost Groaning 1.wav" by Osiruswaltz (CC0) - https://freesound.org/people/Osiruswaltz/sounds/362678/
+- "Creepy Evil Demon Monster Growl Halloween" by Voices_Of_Marz (CC0) - https://freesound.org/people/Voices_Of_Marz/sounds/444444/
+- "Monster_Growls_Grunts_10" by SignatureSoundsOrg (CC0) - https://freesound.org/people/SignatureSoundsOrg/sounds/869056/
+- "Monster Guttural Growl, Dry" by DeqstersLab (CC0) - https://freesound.org/people/DeqstersLab/sounds/734900/
+- "Monster Hiss" by courtneyeck (CC0) - https://freesound.org/people/courtneyeck/sounds/673425/
+- "Alien Xenomorph Hissing and Growling (with and without FX)" by MSEpitaph (CC0) - https://freesound.org/people/MSEpitaph/sounds/545484/
+- "Cat hissing" by egovind (CC0) - https://freesound.org/people/egovind/sounds/725181/
+- "jumpscare_sound.mp3" by 0-0ZaCh (CC0) - https://freesound.org/people/0-0ZaCh/sounds/560040/
+- "death whistle2" by Alpaca_Audio (CC0) - https://freesound.org/people/Alpaca_Audio/sounds/876643/
+- "death whistle4" by Alpaca_Audio (CC0) - https://freesound.org/people/Alpaca_Audio/sounds/876645/
+- "death whistle6" by Alpaca_Audio (CC0) - https://freesound.org/people/Alpaca_Audio/sounds/876647/
+- "death whistle8" by Alpaca_Audio (CC0) - https://freesound.org/people/Alpaca_Audio/sounds/876649/
+- "death whistle9" by Alpaca_Audio (CC0) - https://freesound.org/people/Alpaca_Audio/sounds/876650/
+- "DSGNStngr_DeathWhistle01_InMotionAudio_FREESampleSunday.wav" by InMotionAudio (CC0) - https://freesound.org/people/InMotionAudio/sounds/652035/
+- "heartbeat-80bpm.wav" by loudernoises (CC0) - https://freesound.org/people/loudernoises/sounds/332820/
+- "Heartbeat 97 BPM" by Cloud-10 (CC0) - https://freesound.org/people/Cloud-10/sounds/688735/
+- "Male Breathing Slow" by Kodack (CC0) - https://freesound.org/people/Kodack/sounds/271045/
+- "Male_Slow_Breathing_01" by Artmasterrich (CC0) - https://freesound.org/people/Artmasterrich/sounds/345459/
+- "Male_Breath_Scared_Frozen_Loop_Stereo.wav" by Nox_Sound (CC0) - https://freesound.org/people/Nox_Sound/sounds/554906/
+- "Heavy breathing" by randbsoundbites (CC0) - https://freesound.org/people/randbsoundbites/sounds/844287/
+- "heavy breathing while running" by florianreichelt (CC0) - https://freesound.org/people/florianreichelt/sounds/456037/
+- "Metal Creak 4.wav" by ingudios (CC0) - https://freesound.org/people/ingudios/sounds/119468/
+- "Wood Creak Single V10" by Rudmer_Rotteveel (CC0) - https://freesound.org/people/Rudmer_Rotteveel/sounds/506665/
+- "2022-02-06 wood creak 2.wav" by sit_walk (CC0) - https://freesound.org/people/sit_walk/sounds/618084/
+- "Creaking in Room 8.wav" by Greg_Surr (CC0) - https://freesound.org/people/Greg_Surr/sounds/590171/
+- "Metallic groan long.wav" by Crinkem (CC0) - https://freesound.org/people/Crinkem/sounds/481787/
+- "Metallic Groan" by hinchinbrook (CC0) - https://freesound.org/people/hinchinbrook/sounds/496836/
+- "Creaking Metal - Slow" by EagleStealthTeam (CC0) - https://freesound.org/people/EagleStealthTeam/sounds/172411/
+- "Wood Creak.wav" by claretcanelon (CC0) - https://freesound.org/people/claretcanelon/sounds/346140/
+- "metal locker open close creaks slow groan.flac" by kyles (CC0) - https://freesound.org/people/kyles/sounds/454081/
+- "Foley_Object_Metal_Oven_Creaks_Mono.wav" by Nox_Sound (CC0) - https://freesound.org/people/Nox_Sound/sounds/585734/
+- "Drip 5" by unfa (CC0) - https://freesound.org/people/unfa/sounds/154905/
+- "Water Dripping (Large Echo)" by editor_adp (CC0) - https://freesound.org/people/editor_adp/sounds/162116/
+- "Ambience INT water drip dropping cave grotto spooky (quinta da regaleira portugal).flac" by corkob (CC0) - https://freesound.org/people/corkob/sounds/392668/
+- "Ghost Moan 1.wav" by SirBedlam (CC0) - https://freesound.org/people/SirBedlam/sounds/329519/
+- "creepy moan.wav" by DylanTheFish (CC0) - https://freesound.org/people/DylanTheFish/sounds/396075/
+- "whisper.wav" by IanStarGem (CC0) - https://freesound.org/people/IanStarGem/sounds/341841/
+- "Whisper Evil Little Nothings to Me" by SoundBiterSFX (CC0) - https://freesound.org/people/SoundBiterSFX/sounds/730965/
+- "Set Me upon your brow - Whispering Rough Latin" by JoelMcDaniel (CC0) - https://freesound.org/people/JoelMcDaniel/sounds/851760/
+- "Give yourself to me - Whispering ROUGH LATIN" by JoelMcDaniel (CC0) - https://freesound.org/people/JoelMcDaniel/sounds/851761/
+- "Release me - Whispering ROUGH Latin" by JoelMcDaniel (CC0) - https://freesound.org/people/JoelMcDaniel/sounds/851763/
+- "Monster Low Rumble 2.wav" by ecfike (CC0) - https://freesound.org/people/ecfike/sounds/132873/
+- "Running Downstairs In The Distance (With Extra!).flac" by TheCurlyOne (CC0) - https://freesound.org/people/TheCurlyOne/sounds/434551/
+- "Metallic Pipe Hits on Concrete in Basement.aif" by RutgerMuller (CC0) - https://freesound.org/people/RutgerMuller/sounds/104373/
+- "Clay Pottery Drop ’n’ Break" by Kinoton (CC0) - https://freesound.org/people/Kinoton/sounds/399080/
+- "Heavy stone door opens 2" by PostProdDog (CC0) - https://freesound.org/people/PostProdDog/sounds/578491/
+- "Opening the sarcophagus" by Breviceps (CC0) - https://freesound.org/people/Breviceps/sounds/457529/
+- "Heavy Stone Push" by msavioti (CC0) - https://freesound.org/people/msavioti/sounds/558254/
+- "Gallery footsteps.wav" by sterferny (CC0) - https://freesound.org/people/sterferny/sounds/382321/
+- "Footsteps_Hallway.wav" by georgisound (CC0) - https://freesound.org/people/georgisound/sounds/368834/
+- "Soft Room Tone" by callmethefoo (CC0) - https://freesound.org/people/callmethefoo/sounds/744447/
+- "empty room" by frodeims (CC0) - https://freesound.org/people/frodeims/sounds/611590/
+- "JM_AMB_Room Tone 01_MONO" by Julien_Matthey (CC0) - https://freesound.org/people/Julien_Matthey/sounds/837886/
+- "Wind Howling thru window crack.mp3" by DAVESTALKER (CC0) - https://freesound.org/people/DAVESTALKER/sounds/331527/
+- "Wind howling, Wind whispering, Wind whistles through my door" by Borgory (CC0) - https://freesound.org/people/Borgory/sounds/728737/
+- "Ominous Rumble - loopable (24bit flac)" by steaq (CC0) - https://freesound.org/people/steaq/sounds/593785/
+- "Low Rumble - loopable ambiance" by lennartgreen (CC0) - https://freesound.org/people/lennartgreen/sounds/638914/
+- "Kenney Ui Audio" by Kenney (kenney.nl) (CC0) - https://kenney.nl
+- "Short Whoosh, 13x" by Kinoton (CC0) - https://freesound.org/people/Kinoton/sounds/427979/
+- "Kenney Interface Sounds" by Kenney (kenney.nl) (CC0) - https://kenney.nl
+- Synthesised for this game: tinnitus, radio static and tuning, light hum and flicker, sparks, camera flash, revive chime, the Screamer alarm, stand-in explosion and flashbang (tools/make_sounds.py)
+
+## Fonts
+
+- Cinzel by Natanael Gama (SIL Open Font License 1.1)
+- EB Garamond by Georg Duffner and Octavio Pardo (SIL OFL 1.1)
+- Inter by Rasmus Andersson (SIL OFL 1.1)
+- JetBrains Mono by JetBrains (SIL OFL 1.1)
+- Special Elite by Astigmatic (Apache License 2.0)
+
+## Made for this game
+
+- Procedural textures (flashlight cookie, cobwebs, crack mask, Polaroid frame), lens dirt and model conversion tools: tools/*.py
+- Logo: provided by the player
+
+[Painted Wooden Cabinet](https://polyhaven.com/a/painted_wooden_cabinet) by Kirill Sannikov, Poly Haven. CC0. Converted to a centred GLB for gallery furnishing.
+
+## Court guest and silverwork
+
+- Original Court mesh and poses generated with tools/sculpt_witness.py from the supplied silhouette and face references. The face material samples the supplied portrait. The body uses the procedural pitch shader. The Court attack sound came from the supplied frickbears-3-jumpscare-normal.mp3.
+- Holy Revolver adapted from the supplied revolver.glb with original acanthus scrollwork and silver, pearl and gold materials.
